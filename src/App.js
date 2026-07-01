@@ -1,5 +1,6 @@
 import logo from './logo.svg';
 import './App.css';
+import ProfileCard from './ProfileCard';
 
 
   function Header() {
@@ -17,6 +18,7 @@ function App() {
   return(
     <div>
       <Header />
+      <ProfileCard />
       <Footer />
     </div>
   );
